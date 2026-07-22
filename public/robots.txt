@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magegojo.github.io/weather-now/sitemap.xml
